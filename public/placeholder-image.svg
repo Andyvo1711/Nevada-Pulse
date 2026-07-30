@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Nevada Pulse placeholder image">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c1017"/>
+      <stop offset="60%" stop-color="#1c2333"/>
+      <stop offset="100%" stop-color="#151a24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <polygon points="0,620 220,430 420,600 620,380 860,610 1200,460 1200,800 0,800" fill="#20263a"/>
+  <polygon points="0,700 260,560 520,680 780,540 1040,690 1200,600 1200,800 0,800" fill="#171c29"/>
+  <circle cx="960" cy="180" r="70" fill="#a78bfa" opacity="0.18"/>
+  <line x1="0" y1="0" x2="1200" y2="800" stroke="#8b5cf6" stroke-width="2" opacity="0.15"/>
+  <text x="60" y="740" font-family="Georgia, serif" font-size="42" fill="#f7f4ee" opacity="0.85">NEVADA / PULSE</text>
+</svg>
