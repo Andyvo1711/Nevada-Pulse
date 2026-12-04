@@ -3,7 +3,7 @@ import { Bodoni_Moda, Space_Grotesk } from "next/font/google";
 import Header from "@/components/Header";
 import SignalBar from "@/components/SignalBar";
 import Footer from "@/components/Footer";
-import { buildMetadata, buildOrganizationJsonLd, buildWebsiteJsonLd } from "@/lib/metadata";
+import { buildMetadata, getSiteUrl, buildOrganizationJsonLd, buildWebsiteJsonLd } from "@/lib/metadata";
 import "./globals.css";
 
 const bodoniModa = Bodoni_Moda({
@@ -18,12 +18,15 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
-export const metadata: Metadata = buildMetadata({
+export const metadata: Metadata = {
+  metadataBase: new URL(getSiteUrl()),
+  ...buildMetadata({
   title: "Nevada Pulse",
   description:
     "Nevada Pulse is a statewide digital news publication covering politics, business, technology, travel, entertainment, beauty and wellness, sports, and opinion across Nevada.",
   path: "/",
-});
+  }),
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const organizationJsonLd = buildOrganizationJsonLd();

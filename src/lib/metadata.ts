@@ -7,7 +7,7 @@ export const SITE_NAME = "Nevada Pulse";
 export const SITE_TAGLINE = "The Beat of the Silver State.";
 
 export function getSiteUrl(): string {
-  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "http://localhost:3000").replace(/\/+$/, "");
+  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "https://www.nevadapulse.cloud").replace(/\/+$/, "");
 }
 
 interface BuildMetadataOptions {
