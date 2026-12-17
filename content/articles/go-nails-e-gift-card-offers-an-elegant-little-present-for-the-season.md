@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-offers-an-elegant-little-present-for-the-season"
 excerpt: "An elegant little present of beauty and self-care can settle the question of what to give."
 category: "business"
 date: "2026-12-17"
-image: "/images/go-nails-e-gift-card-b2c.jpg"
+image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
 tags: []

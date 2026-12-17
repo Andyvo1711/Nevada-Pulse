@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-makes-the-case-for-low-overhead-salon-gifting"
 excerpt: "With no printing or shipping to pay for up front, a digital gift card can help nail salons grow cash flow, loyalty and their customer base."
 category: "business"
 date: "2026-11-23"
-image: "/images/go-nails-e-gift-card-b2b.jpg"
+image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
 tags: []
